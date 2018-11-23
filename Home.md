@@ -10,3 +10,7 @@ $vrBeneficios = new \VrBeneficios\Acquirer('cliente_id', 'client_secret', \VrBen
 ```
 
 ## Índice
+* [Importante](https://github.com/pagarme/pagarme-php/wiki#importante)
+* Recursos
+  * [Transações](https://github.com/pagarme/pagarme-php/wiki/)
+
