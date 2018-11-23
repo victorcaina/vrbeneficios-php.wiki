@@ -1,4 +1,4 @@
-# GetNet PHP SDK
+# Vr Benefícios PHP SDK
 Esta é a documentação do nosso SDK, baseado nos recursos oferecidos pela [VrBenefícios API](https://dev.vr.com.br/api-portal/).
 
 ## Importante
